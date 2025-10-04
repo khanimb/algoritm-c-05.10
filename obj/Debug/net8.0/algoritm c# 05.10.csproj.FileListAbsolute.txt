@@ -1,0 +1,14 @@
+C:\Users\Xanim\Desktop\algoritm c# 05.10\obj\Debug\net8.0\algoritm c# 05.10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Xanim\Desktop\algoritm c# 05.10\obj\Debug\net8.0\algoritm c# 05.10.AssemblyInfoInputs.cache
+C:\Users\Xanim\Desktop\algoritm c# 05.10\obj\Debug\net8.0\algoritm c# 05.10.AssemblyInfo.cs
+C:\Users\Xanim\Desktop\algoritm c# 05.10\obj\Debug\net8.0\algoritm c# 05.10.csproj.CoreCompileInputs.cache
+C:\Users\Xanim\Desktop\algoritm c# 05.10\bin\Debug\net8.0\algoritm c# 05.10.exe
+C:\Users\Xanim\Desktop\algoritm c# 05.10\bin\Debug\net8.0\algoritm c# 05.10.deps.json
+C:\Users\Xanim\Desktop\algoritm c# 05.10\bin\Debug\net8.0\algoritm c# 05.10.runtimeconfig.json
+C:\Users\Xanim\Desktop\algoritm c# 05.10\bin\Debug\net8.0\algoritm c# 05.10.dll
+C:\Users\Xanim\Desktop\algoritm c# 05.10\bin\Debug\net8.0\algoritm c# 05.10.pdb
+C:\Users\Xanim\Desktop\algoritm c# 05.10\obj\Debug\net8.0\algoritm c# 05.10.dll
+C:\Users\Xanim\Desktop\algoritm c# 05.10\obj\Debug\net8.0\refint\algoritm c# 05.10.dll
+C:\Users\Xanim\Desktop\algoritm c# 05.10\obj\Debug\net8.0\algoritm c# 05.10.pdb
+C:\Users\Xanim\Desktop\algoritm c# 05.10\obj\Debug\net8.0\algoritm c# 05.10.genruntimeconfig.cache
+C:\Users\Xanim\Desktop\algoritm c# 05.10\obj\Debug\net8.0\ref\algoritm c# 05.10.dll

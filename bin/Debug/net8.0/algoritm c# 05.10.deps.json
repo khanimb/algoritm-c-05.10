@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "algoritm c# 05.10/1.0.0": {
+        "runtime": {
+          "algoritm c# 05.10.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "algoritm c# 05.10/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
